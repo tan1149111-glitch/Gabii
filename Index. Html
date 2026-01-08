@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EarnSmart – Make Money Online</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fa; color: #333; }
+    header { background: #0f172a; color: #fff; padding: 20px; text-align: center; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    .card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); margin-bottom: 20px; }
+    .btn { display: inline-block; padding: 12px 20px; background: #2563eb; color: #fff; border-radius: 8px; text-decoration: none; }
+    .btn:hover { background: #1d4ed8; }
+    footer { background: #020617; color: #cbd5f5; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EarnSmart</h1>
+    <p>Smart Ways to Earn Money Online</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>💰 Affiliate Marketing</h2>
+      <p>Promote trusted products and earn commission for every sale.</p>
+      <a href="#" class="btn">Start Promoting</a>
+    </div>
+
+    <div class="card">
+      <h2>📢 Ads & Sponsorship</h2>
+      <p>Earn passive income using Google AdSense or direct sponsors.</p>
+      <a href="#" class="btn">Enable Ads</a>
+    </div>
+
+    <div class="card">
+      <h2>📘 Digital Products</h2>
+      <p>Sell ebooks, courses, or tools directly from your website.</p>
+      <a href="#" class="btn">Sell Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 EarnSmart | Build Your Online Income</p>
+  </footer>
+</body>
+</html>
